@@ -1,0 +1,14 @@
+Model: loungeChairRelax
+Author: Kenney (https://kenney.nl)
+Pack: Furniture Pack 1.0
+Source page: https://opengameart.org/content/furniture-kit
+Creator page: https://kenney.nl/assets/furniture-kit
+Downloaded archive: https://opengameart.org/sites/default/files/kenney_furniturePack.zip
+License: Creative Commons Zero (CC0)
+License copy: LICENSE.txt
+
+Original OBJ and MTL files are included without geometry changes.
+Three obsolete "usemap" records were removed for OBJLoader compatibility;
+the corresponding "usemtl" records and all materials remain unchanged.
+The original isometric preview is included as preview.png.
+Upholstery colors are changed at runtime on the material named "carpet".
